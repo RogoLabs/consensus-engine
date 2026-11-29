@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:21:14Z",
+  "generated_at": "2026-11-29T05:02:24Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -450,6 +450,14 @@
       "gh_higher_count": 4
     },
     {
+      "cwe_id": "CWE-401",
+      "name": "Memory Leak",
+      "conflict_count": 10,
+      "avg_variance": 2.14,
+      "nvd_higher_count": 9,
+      "gh_higher_count": 1
+    },
+    {
       "cwe_id": "CWE-248",
       "name": "CWE-248",
       "conflict_count": 10,
@@ -534,14 +542,6 @@
       "name": "CWE-311",
       "conflict_count": 9,
       "avg_variance": 2.39,
-      "nvd_higher_count": 9,
-      "gh_higher_count": 0
-    },
-    {
-      "cwe_id": "CWE-401",
-      "name": "Memory Leak",
-      "conflict_count": 9,
-      "avg_variance": 2.16,
       "nvd_higher_count": 9,
       "gh_higher_count": 0
     },
