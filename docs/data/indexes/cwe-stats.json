@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:09:19Z",
+  "generated_at": "2026-12-01T08:29:49Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -12,9 +12,9 @@
     {
       "cwe_id": "CWE-22",
       "name": "Path Traversal",
-      "conflict_count": 127,
+      "conflict_count": 128,
       "avg_variance": 1.44,
-      "nvd_higher_count": 63,
+      "nvd_higher_count": 64,
       "gh_higher_count": 64
     },
     {
@@ -338,6 +338,14 @@
       "gh_higher_count": 3
     },
     {
+      "cwe_id": "CWE-73",
+      "name": "CWE-73",
+      "conflict_count": 15,
+      "avg_variance": 1.05,
+      "nvd_higher_count": 9,
+      "gh_higher_count": 6
+    },
+    {
       "cwe_id": "CWE-290",
       "name": "CWE-290",
       "conflict_count": 15,
@@ -352,14 +360,6 @@
       "avg_variance": 1.4,
       "nvd_higher_count": 9,
       "gh_higher_count": 5
-    },
-    {
-      "cwe_id": "CWE-73",
-      "name": "CWE-73",
-      "conflict_count": 14,
-      "avg_variance": 1.09,
-      "nvd_higher_count": 8,
-      "gh_higher_count": 6
     },
     {
       "cwe_id": "CWE-416",
