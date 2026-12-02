@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:29:49Z",
+  "generated_at": "2026-12-02T10:04:17Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -562,6 +562,14 @@
       "gh_higher_count": 1
     },
     {
+      "cwe_id": "CWE-476",
+      "name": "NULL Pointer Dereference",
+      "conflict_count": 9,
+      "avg_variance": 1.46,
+      "nvd_higher_count": 8,
+      "gh_higher_count": 1
+    },
+    {
       "cwe_id": "CWE-1188",
       "name": "CWE-1188",
       "conflict_count": 8,
@@ -576,14 +584,6 @@
       "avg_variance": 0.55,
       "nvd_higher_count": 3,
       "gh_higher_count": 5
-    },
-    {
-      "cwe_id": "CWE-476",
-      "name": "NULL Pointer Dereference",
-      "conflict_count": 8,
-      "avg_variance": 1.5,
-      "nvd_higher_count": 8,
-      "gh_higher_count": 0
     },
     {
       "cwe_id": "CWE-915",
