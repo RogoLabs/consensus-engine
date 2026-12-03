@@ -192,6 +192,14 @@
     "published_date": "2020-10-12"
   },
   {
+    "cve_id": "CVE-2020-16846",
+    "nvd_score": 9.8,
+    "github_score": 9.8,
+    "cvss_variance": 0.0,
+    "assigning_cna": "mitre",
+    "published_date": "2020-11-06"
+  },
+  {
     "cve_id": "CVE-2020-17511",
     "nvd_score": 6.5,
     "github_score": 2.8,

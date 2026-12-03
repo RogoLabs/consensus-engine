@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:04:17Z",
+  "generated_at": "2026-12-03T14:26:33Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -82,20 +82,20 @@
       "gh_higher_count": 20
     },
     {
+      "cwe_id": "CWE-78",
+      "name": "OS Command Injection",
+      "conflict_count": 53,
+      "avg_variance": 1.32,
+      "nvd_higher_count": 29,
+      "gh_higher_count": 24
+    },
+    {
       "cwe_id": "CWE-89",
       "name": "SQL Injection",
       "conflict_count": 53,
       "avg_variance": 1.85,
       "nvd_higher_count": 25,
       "gh_higher_count": 28
-    },
-    {
-      "cwe_id": "CWE-78",
-      "name": "OS Command Injection",
-      "conflict_count": 52,
-      "avg_variance": 1.34,
-      "nvd_higher_count": 29,
-      "gh_higher_count": 23
     },
     {
       "cwe_id": "CWE-400",
