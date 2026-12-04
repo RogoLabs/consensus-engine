@@ -1,9 +1,9 @@
 {
-  "total_cves": 313074,
-  "comparable_count": 14376,
+  "total_cves": 313337,
+  "comparable_count": 14381,
   "conflict_count": 2167,
   "conflict_rate": 15.1,
-  "gap_count": 301580,
+  "gap_count": 301824,
   "rejected_scored_count": 0,
   "max_drift_score": 6.9,
   "max_drift_cve": "CVE-2025-47735",
@@ -107,7 +107,7 @@
     "2026": {
       "nvd_higher": 644,
       "gh_higher": 329,
-      "comparable": 8155
+      "comparable": 8160
     }
   },
   "severity_flip_count": 1214,
@@ -221,7 +221,7 @@
     "Medium": 1013,
     "Low": 53
   },
-  "avg_days_to_analysis": 2735.8,
+  "avg_days_to_analysis": 2735.3,
   "p90_days_to_analysis": 7147,
-  "generated_at": "2026-12-04T09:36:19Z"
+  "generated_at": "2026-12-04T20:20:21Z"
 }

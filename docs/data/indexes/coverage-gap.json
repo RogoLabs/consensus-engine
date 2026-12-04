@@ -1,14 +1,14 @@
 {
-  "total": 13615,
+  "total": 13610,
   "avg_github_score": 6.93,
   "severity_distribution": {
-    "critical": 2100,
-    "high": 4912,
+    "critical": 2098,
+    "high": 4910,
     "medium": 6048,
-    "low": 555
+    "low": 554
   },
   "nvd_status_breakdown": {
-    "No NVD Record": 13552,
+    "No NVD Record": 13547,
     "Rejected": 60,
     "Deferred": 1,
     "Analyzed": 2
@@ -1522,24 +1522,6 @@
       "github_score": 9.9,
       "github_cvss_version": "3.1",
       "ghsa_id": "GHSA-c2gg-4gq4-jv5j",
-      "nvd_status": "No NVD Record",
-      "assigning_cna": null,
-      "published_date": null
-    },
-    {
-      "cve_id": "CVE-2026-45262",
-      "github_score": 9.9,
-      "github_cvss_version": "3.1",
-      "ghsa_id": "GHSA-5qmh-x653-g8qj",
-      "nvd_status": "No NVD Record",
-      "assigning_cna": null,
-      "published_date": null
-    },
-    {
-      "cve_id": "CVE-2026-77526",
-      "github_score": 9.9,
-      "github_cvss_version": "3.1",
-      "ghsa_id": "GHSA-hgjx-r89m-m7v4",
       "nvd_status": "No NVD Record",
       "assigning_cna": null,
       "published_date": null
@@ -4513,7 +4495,25 @@
       "nvd_status": "No NVD Record",
       "assigning_cna": null,
       "published_date": null
+    },
+    {
+      "cve_id": "CVE-2019-15151",
+      "github_score": 9.8,
+      "github_cvss_version": "3.0",
+      "ghsa_id": "GHSA-874w-m2v2-mj64",
+      "nvd_status": "No NVD Record",
+      "assigning_cna": null,
+      "published_date": null
+    },
+    {
+      "cve_id": "CVE-2019-15224",
+      "github_score": 9.8,
+      "github_cvss_version": "3.0",
+      "ghsa_id": "GHSA-333g-rpr4-7hxq",
+      "nvd_status": "No NVD Record",
+      "assigning_cna": null,
+      "published_date": null
     }
   ],
-  "generated_at": "2026-12-04T09:36:20Z"
+  "generated_at": "2026-12-04T20:20:21Z"
 }
