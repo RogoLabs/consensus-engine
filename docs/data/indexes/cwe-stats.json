@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T14:26:33Z",
+  "generated_at": "2026-12-04T09:36:20Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
       "name": "Cross-site Scripting (XSS)",
-      "conflict_count": 330,
+      "conflict_count": 331,
       "avg_variance": 1.53,
-      "nvd_higher_count": 98,
+      "nvd_higher_count": 99,
       "gh_higher_count": 232
     },
     {

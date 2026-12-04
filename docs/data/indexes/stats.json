@@ -1,9 +1,9 @@
 {
-  "total_cves": 312611,
-  "comparable_count": 14342,
-  "conflict_count": 2166,
+  "total_cves": 313074,
+  "comparable_count": 14376,
+  "conflict_count": 2167,
   "conflict_rate": 15.1,
-  "gap_count": 301125,
+  "gap_count": 301580,
   "rejected_scored_count": 0,
   "max_drift_score": 6.9,
   "max_drift_cve": "CVE-2025-47735",
@@ -12,7 +12,7 @@
   "avg_variance": 1.53,
   "median_variance": 1.3,
   "direction_asymmetry": {
-    "nvd_higher_count": 1330,
+    "nvd_higher_count": 1331,
     "gh_higher_count": 836
   },
   "conflict_by_year": {
@@ -31,7 +31,7 @@
     "2023": 35,
     "2024": 578,
     "2025": 513,
-    "2026": 972
+    "2026": 973
   },
   "conflict_direction_by_year": {
     "2012": {
@@ -105,9 +105,9 @@
       "comparable": 2275
     },
     "2026": {
-      "nvd_higher": 643,
+      "nvd_higher": 644,
       "gh_higher": 329,
-      "comparable": 8121
+      "comparable": 8155
     }
   },
   "severity_flip_count": 1214,
@@ -122,7 +122,7 @@
     "High\u2192Low": 24,
     "Medium\u2192Critical": 36,
     "Medium\u2192High": 252,
-    "Medium\u2192Medium": 568,
+    "Medium\u2192Medium": 569,
     "Medium\u2192Low": 156,
     "Low\u2192Critical": 1,
     "Low\u2192High": 2,
@@ -133,13 +133,13 @@
     "nvd": {
       "Critical": 333,
       "High": 768,
-      "Medium": 1012,
+      "Medium": 1013,
       "Low": 53
     },
     "gh": {
       "Critical": 220,
       "High": 683,
-      "Medium": 1046,
+      "Medium": 1047,
       "Low": 217
     }
   },
@@ -157,7 +157,7 @@
     {
       "bucket": "1.0-1.5",
       "min": 1.0,
-      "count": 516
+      "count": 517
     },
     {
       "bucket": "1.5-2.0",
@@ -218,10 +218,10 @@
   "severity_distribution": {
     "Critical": 333,
     "High": 768,
-    "Medium": 1012,
+    "Medium": 1013,
     "Low": 53
   },
-  "avg_days_to_analysis": 2740.4,
+  "avg_days_to_analysis": 2735.8,
   "p90_days_to_analysis": 7147,
-  "generated_at": "2026-12-03T14:26:32Z"
+  "generated_at": "2026-12-04T09:36:19Z"
 }

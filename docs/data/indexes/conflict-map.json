@@ -17280,6 +17280,14 @@
     "published_date": "2026-05-20"
   },
   {
+    "cve_id": "CVE-2026-91110",
+    "nvd_score": 6.4,
+    "github_score": 5.4,
+    "cvss_variance": 1.0,
+    "assigning_cna": "github",
+    "published_date": "2026-11-16"
+  },
+  {
     "cve_id": "CVE-2026-9205",
     "nvd_score": 9.8,
     "github_score": 9.1,
