@@ -10648,6 +10648,22 @@
     "published_date": "2026-07-29"
   },
   {
+    "cve_id": "CVE-2026-145367",
+    "nvd_score": 7.7,
+    "github_score": 6.8,
+    "cvss_variance": 0.9,
+    "assigning_cna": "github",
+    "published_date": "2026-12-04"
+  },
+  {
+    "cve_id": "CVE-2026-145368",
+    "nvd_score": 7.7,
+    "github_score": 8.6,
+    "cvss_variance": 0.9,
+    "assigning_cna": "github",
+    "published_date": "2026-12-04"
+  },
+  {
     "cve_id": "CVE-2026-14643",
     "nvd_score": 7.5,
     "github_score": 5.9,

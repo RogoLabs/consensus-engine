@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:20:21Z",
+  "generated_at": "2026-12-05T05:39:27Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -20,9 +20,9 @@
     {
       "cwe_id": "CWE-863",
       "name": "Incorrect Authorization",
-      "conflict_count": 97,
+      "conflict_count": 98,
       "avg_variance": 1.4,
-      "nvd_higher_count": 70,
+      "nvd_higher_count": 71,
       "gh_higher_count": 27
     },
     {
@@ -498,6 +498,14 @@
       "gh_higher_count": 2
     },
     {
+      "cwe_id": "CWE-476",
+      "name": "NULL Pointer Dereference",
+      "conflict_count": 10,
+      "avg_variance": 1.4,
+      "nvd_higher_count": 8,
+      "gh_higher_count": 2
+    },
+    {
       "cwe_id": "CWE-441",
       "name": "CWE-441",
       "conflict_count": 10,
@@ -558,14 +566,6 @@
       "name": "CWE-256",
       "conflict_count": 9,
       "avg_variance": 1.68,
-      "nvd_higher_count": 8,
-      "gh_higher_count": 1
-    },
-    {
-      "cwe_id": "CWE-476",
-      "name": "NULL Pointer Dereference",
-      "conflict_count": 9,
-      "avg_variance": 1.46,
       "nvd_higher_count": 8,
       "gh_higher_count": 1
     },
