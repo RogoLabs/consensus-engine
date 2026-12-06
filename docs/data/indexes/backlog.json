@@ -4,14 +4,14 @@
   "p90_days_to_analysis": 7147,
   "awaiting_analysis_count": 13735,
   "undergoing_analysis_count": 597,
-  "deferred_count": 68330,
+  "deferred_count": 68356,
   "status_breakdown": {
     "Modified": 122030,
     "Rejected": 9353,
     "Analyzed": 77489,
-    "Deferred": 68330,
+    "Deferred": 68356,
     "Unknown": 14037,
-    "Received": 8668,
+    "Received": 8680,
     "Awaiting Analysis": 13735,
     "Undergoing Analysis": 597
   },
@@ -41,5 +41,5 @@
       "count": 113388
     }
   ],
-  "generated_at": "2026-12-06T05:17:27Z"
+  "generated_at": "2026-12-06T15:10:40Z"
 }
