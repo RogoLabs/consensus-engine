@@ -1,9 +1,9 @@
 {
-  "total_cves": 314277,
+  "total_cves": 314325,
   "comparable_count": 14445,
   "conflict_count": 2169,
   "conflict_rate": 15.0,
-  "gap_count": 302755,
+  "gap_count": 302803,
   "rejected_scored_count": 0,
   "max_drift_score": 6.9,
   "max_drift_cve": "CVE-2025-47735",
@@ -223,5 +223,5 @@
   },
   "avg_days_to_analysis": 2735.2,
   "p90_days_to_analysis": 7147,
-  "generated_at": "2026-12-06T15:10:39Z"
+  "generated_at": "2026-12-06T23:57:57Z"
 }
