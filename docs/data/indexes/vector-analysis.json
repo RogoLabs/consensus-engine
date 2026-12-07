@@ -1,20 +1,20 @@
 {
-  "comparable_conflicts": 2169,
+  "comparable_conflicts": 2172,
   "vector_only_conflicts": 79,
-  "generated_at": "2026-12-07T05:42:13Z",
+  "generated_at": "2026-12-07T18:12:58Z",
   "metrics": [
     {
       "key": "AC",
       "name": "Attack Complexity",
-      "total": 2169,
-      "disagree_count": 696,
+      "total": 2172,
+      "disagree_count": 698,
       "disagree_rate": 32.1,
-      "nvd_higher_count": 642,
+      "nvd_higher_count": 644,
       "gh_higher_count": 54,
       "top_transitions": [
         {
           "transition": "L\u2192H",
-          "count": 642
+          "count": 644
         },
         {
           "transition": "H\u2192L",
@@ -25,11 +25,11 @@
     {
       "key": "A",
       "name": "Availability",
-      "total": 2169,
-      "disagree_count": 666,
+      "total": 2172,
+      "disagree_count": 667,
       "disagree_rate": 30.7,
       "nvd_higher_count": 411,
-      "gh_higher_count": 255,
+      "gh_higher_count": 256,
       "top_transitions": [
         {
           "transition": "H\u2192L",
@@ -45,7 +45,7 @@
         },
         {
           "transition": "N\u2192H",
-          "count": 91
+          "count": 92
         },
         {
           "transition": "L\u2192N",
@@ -56,10 +56,10 @@
     {
       "key": "C",
       "name": "Confidentiality",
-      "total": 2169,
-      "disagree_count": 624,
+      "total": 2172,
+      "disagree_count": 625,
       "disagree_rate": 28.8,
-      "nvd_higher_count": 315,
+      "nvd_higher_count": 316,
       "gh_higher_count": 309,
       "top_transitions": [
         {
@@ -72,7 +72,7 @@
         },
         {
           "transition": "H\u2192N",
-          "count": 77
+          "count": 78
         },
         {
           "transition": "N\u2192L",
@@ -87,15 +87,15 @@
     {
       "key": "S",
       "name": "Scope",
-      "total": 2169,
-      "disagree_count": 575,
+      "total": 2172,
+      "disagree_count": 576,
       "disagree_rate": 26.5,
       "nvd_higher_count": 228,
-      "gh_higher_count": 347,
+      "gh_higher_count": 348,
       "top_transitions": [
         {
           "transition": "U\u2192C",
-          "count": 347
+          "count": 348
         },
         {
           "transition": "C\u2192U",
@@ -106,11 +106,11 @@
     {
       "key": "I",
       "name": "Integrity",
-      "total": 2169,
-      "disagree_count": 568,
+      "total": 2172,
+      "disagree_count": 569,
       "disagree_rate": 26.2,
       "nvd_higher_count": 307,
-      "gh_higher_count": 261,
+      "gh_higher_count": 262,
       "top_transitions": [
         {
           "transition": "H\u2192L",
@@ -137,11 +137,11 @@
     {
       "key": "PR",
       "name": "Privileges Required",
-      "total": 2169,
-      "disagree_count": 511,
+      "total": 2172,
+      "disagree_count": 512,
       "disagree_rate": 23.6,
       "nvd_higher_count": 343,
-      "gh_higher_count": 168,
+      "gh_higher_count": 169,
       "top_transitions": [
         {
           "transition": "N\u2192L",
@@ -149,7 +149,7 @@
         },
         {
           "transition": "L\u2192N",
-          "count": 130
+          "count": 131
         },
         {
           "transition": "L\u2192H",
@@ -168,15 +168,15 @@
     {
       "key": "UI",
       "name": "User Interaction",
-      "total": 2169,
-      "disagree_count": 303,
+      "total": 2172,
+      "disagree_count": 304,
       "disagree_rate": 14.0,
-      "nvd_higher_count": 167,
+      "nvd_higher_count": 168,
       "gh_higher_count": 136,
       "top_transitions": [
         {
           "transition": "N\u2192R",
-          "count": 167
+          "count": 168
         },
         {
           "transition": "R\u2192N",
@@ -187,9 +187,9 @@
     {
       "key": "AV",
       "name": "Attack Vector",
-      "total": 2169,
+      "total": 2172,
       "disagree_count": 153,
-      "disagree_rate": 7.1,
+      "disagree_rate": 7.0,
       "nvd_higher_count": 122,
       "gh_higher_count": 31,
       "top_transitions": [

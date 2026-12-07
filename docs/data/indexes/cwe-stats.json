@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:42:14Z",
+  "generated_at": "2026-12-07T18:12:59Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -12,10 +12,10 @@
     {
       "cwe_id": "CWE-22",
       "name": "Path Traversal",
-      "conflict_count": 128,
-      "avg_variance": 1.44,
-      "nvd_higher_count": 64,
-      "gh_higher_count": 64
+      "conflict_count": 130,
+      "avg_variance": 1.45,
+      "nvd_higher_count": 65,
+      "gh_higher_count": 65
     },
     {
       "cwe_id": "CWE-863",
