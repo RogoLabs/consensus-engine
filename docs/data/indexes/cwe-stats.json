@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:26:26Z",
+  "generated_at": "2026-12-08T23:03:37Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -28,9 +28,9 @@
     {
       "cwe_id": "CWE-918",
       "name": "Server-Side Request Forgery (SSRF)",
-      "conflict_count": 89,
+      "conflict_count": 90,
       "avg_variance": 1.32,
-      "nvd_higher_count": 51,
+      "nvd_higher_count": 52,
       "gh_higher_count": 38
     },
     {
@@ -132,9 +132,9 @@
     {
       "cwe_id": "CWE-352",
       "name": "Cross-Site Request Forgery",
-      "conflict_count": 31,
+      "conflict_count": 32,
       "avg_variance": 1.63,
-      "nvd_higher_count": 21,
+      "nvd_higher_count": 22,
       "gh_higher_count": 10
     },
     {
@@ -218,6 +218,14 @@
       "gh_higher_count": 9
     },
     {
+      "cwe_id": "CWE-190",
+      "name": "CWE-190",
+      "conflict_count": 21,
+      "avg_variance": 1.71,
+      "nvd_higher_count": 18,
+      "gh_higher_count": 3
+    },
+    {
       "cwe_id": "CWE-347",
       "name": "CWE-347",
       "conflict_count": 20,
@@ -232,14 +240,6 @@
       "avg_variance": 2.09,
       "nvd_higher_count": 13,
       "gh_higher_count": 7
-    },
-    {
-      "cwe_id": "CWE-190",
-      "name": "CWE-190",
-      "conflict_count": 20,
-      "avg_variance": 1.75,
-      "nvd_higher_count": 17,
-      "gh_higher_count": 3
     },
     {
       "cwe_id": "CWE-77",
@@ -274,6 +274,14 @@
       "gh_higher_count": 10
     },
     {
+      "cwe_id": "CWE-346",
+      "name": "CWE-346",
+      "conflict_count": 18,
+      "avg_variance": 1.26,
+      "nvd_higher_count": 13,
+      "gh_higher_count": 5
+    },
+    {
       "cwe_id": "CWE-80",
       "name": "CWE-80",
       "conflict_count": 17,
@@ -296,14 +304,6 @@
       "avg_variance": 1.99,
       "nvd_higher_count": 11,
       "gh_higher_count": 6
-    },
-    {
-      "cwe_id": "CWE-346",
-      "name": "CWE-346",
-      "conflict_count": 17,
-      "avg_variance": 1.29,
-      "nvd_higher_count": 12,
-      "gh_higher_count": 5
     },
     {
       "cwe_id": "CWE-88",

@@ -1,45 +1,45 @@
 {
-  "total_with_analysis_date": 199959,
-  "avg_days_to_analysis": 2731.7,
-  "p90_days_to_analysis": 7146,
-  "awaiting_analysis_count": 13685,
-  "undergoing_analysis_count": 554,
-  "deferred_count": 68675,
+  "total_with_analysis_date": 200277,
+  "avg_days_to_analysis": 2727.6,
+  "p90_days_to_analysis": 7145,
+  "awaiting_analysis_count": 15166,
+  "undergoing_analysis_count": 560,
+  "deferred_count": 69195,
   "status_breakdown": {
-    "Modified": 122051,
-    "Rejected": 9363,
-    "Analyzed": 77748,
-    "Deferred": 68675,
-    "Unknown": 14014,
-    "Received": 9218,
-    "Awaiting Analysis": 13685,
-    "Undergoing Analysis": 554
+    "Modified": 122092,
+    "Rejected": 9366,
+    "Analyzed": 78024,
+    "Deferred": 69195,
+    "Unknown": 14015,
+    "Awaiting Analysis": 15166,
+    "Undergoing Analysis": 560,
+    "Received": 9117
   },
   "distribution_buckets": [
     {
       "range": "0\u20137 days",
-      "count": 34091
+      "count": 34207
     },
     {
       "range": "8\u201330 days",
-      "count": 17867
+      "count": 17995
     },
     {
       "range": "31\u201390 days",
-      "count": 7150
+      "count": 7204
     },
     {
       "range": "91\u2013180 days",
-      "count": 9961
+      "count": 9962
     },
     {
       "range": "181\u2013365 days",
-      "count": 17480
+      "count": 17484
     },
     {
       "range": ">365 days",
-      "count": 113410
+      "count": 113425
     }
   ],
-  "generated_at": "2026-12-08T09:26:25Z"
+  "generated_at": "2026-12-08T23:03:37Z"
 }

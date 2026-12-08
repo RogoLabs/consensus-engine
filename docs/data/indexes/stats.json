@@ -1,9 +1,9 @@
 {
-  "total_cves": 315308,
-  "comparable_count": 14482,
-  "conflict_count": 2175,
+  "total_cves": 317535,
+  "comparable_count": 14491,
+  "conflict_count": 2180,
   "conflict_rate": 15.0,
-  "gap_count": 303770,
+  "gap_count": 305989,
   "rejected_scored_count": 0,
   "max_drift_score": 6.9,
   "max_drift_cve": "CVE-2025-47735",
@@ -12,7 +12,7 @@
   "avg_variance": 1.53,
   "median_variance": 1.3,
   "direction_asymmetry": {
-    "nvd_higher_count": 1335,
+    "nvd_higher_count": 1340,
     "gh_higher_count": 840
   },
   "conflict_by_year": {
@@ -31,7 +31,7 @@
     "2023": 36,
     "2024": 578,
     "2025": 513,
-    "2026": 979
+    "2026": 984
   },
   "conflict_direction_by_year": {
     "2012": {
@@ -105,24 +105,24 @@
       "comparable": 2275
     },
     "2026": {
-      "nvd_higher": 648,
+      "nvd_higher": 653,
       "gh_higher": 331,
-      "comparable": 8247
+      "comparable": 8256
     }
   },
-  "severity_flip_count": 1219,
+  "severity_flip_count": 1223,
   "severity_flip_matrix": {
     "Critical\u2192Critical": 90,
-    "Critical\u2192High": 164,
+    "Critical\u2192High": 166,
     "Critical\u2192Medium": 71,
     "Critical\u2192Low": 8,
     "High\u2192Critical": 94,
     "High\u2192High": 267,
-    "High\u2192Medium": 389,
+    "High\u2192Medium": 391,
     "High\u2192Low": 24,
     "Medium\u2192Critical": 37,
     "Medium\u2192High": 252,
-    "Medium\u2192Medium": 570,
+    "Medium\u2192Medium": 571,
     "Medium\u2192Low": 156,
     "Low\u2192Critical": 1,
     "Low\u2192High": 2,
@@ -131,15 +131,15 @@
   },
   "severity_matrix_totals": {
     "nvd": {
-      "Critical": 333,
-      "High": 774,
-      "Medium": 1015,
+      "Critical": 335,
+      "High": 776,
+      "Medium": 1016,
       "Low": 53
     },
     "gh": {
       "Critical": 222,
-      "High": 685,
-      "Medium": 1051,
+      "High": 687,
+      "Medium": 1054,
       "Low": 217
     }
   },
@@ -152,17 +152,17 @@
     {
       "bucket": "0.5-1.0",
       "min": 0.5,
-      "count": 390
+      "count": 391
     },
     {
       "bucket": "1.0-1.5",
       "min": 1.0,
-      "count": 517
+      "count": 519
     },
     {
       "bucket": "1.5-2.0",
       "min": 1.5,
-      "count": 361
+      "count": 363
     },
     {
       "bucket": "2.0-2.5",
@@ -216,12 +216,12 @@
     }
   ],
   "severity_distribution": {
-    "Critical": 333,
-    "High": 774,
-    "Medium": 1015,
+    "Critical": 335,
+    "High": 776,
+    "Medium": 1016,
     "Low": 53
   },
-  "avg_days_to_analysis": 2731.7,
-  "p90_days_to_analysis": 7146,
-  "generated_at": "2026-12-08T09:26:25Z"
+  "avg_days_to_analysis": 2727.6,
+  "p90_days_to_analysis": 7145,
+  "generated_at": "2026-12-08T23:03:36Z"
 }

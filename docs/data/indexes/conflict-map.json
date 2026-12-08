@@ -10552,6 +10552,14 @@
     "published_date": "2026-10-26"
   },
   {
+    "cve_id": "CVE-2026-118266",
+    "nvd_score": 7.1,
+    "github_score": 5.3,
+    "cvss_variance": 1.8,
+    "assigning_cna": "github",
+    "published_date": "2026-10-28"
+  },
+  {
     "cve_id": "CVE-2026-118654",
     "nvd_score": 7.5,
     "github_score": 5.9,
@@ -17296,6 +17304,14 @@
     "published_date": "2026-09-04"
   },
   {
+    "cve_id": "CVE-2026-85363",
+    "nvd_score": 9.8,
+    "github_score": 8.8,
+    "cvss_variance": 1.0,
+    "assigning_cna": "microsoft",
+    "published_date": "2026-10-13"
+  },
+  {
     "cve_id": "CVE-2026-87029",
     "nvd_score": 7.5,
     "github_score": 5.9,
@@ -17376,6 +17392,22 @@
     "published_date": "2026-06-15"
   },
   {
+    "cve_id": "CVE-2026-96229",
+    "nvd_score": 7.5,
+    "github_score": 6.5,
+    "cvss_variance": 1.0,
+    "assigning_cna": "microsoft",
+    "published_date": "2026-10-13"
+  },
+  {
+    "cve_id": "CVE-2026-96234",
+    "nvd_score": 5.9,
+    "github_score": 5.3,
+    "cvss_variance": 0.6,
+    "assigning_cna": "microsoft",
+    "published_date": "2026-10-13"
+  },
+  {
     "cve_id": "CVE-2026-96760",
     "nvd_score": 9.8,
     "github_score": 9.1,
@@ -17390,6 +17422,14 @@
     "cvss_variance": 2.0,
     "assigning_cna": "redhat",
     "published_date": "2026-05-27"
+  },
+  {
+    "cve_id": "CVE-2026-97388",
+    "nvd_score": 10.0,
+    "github_score": 8.2,
+    "cvss_variance": 1.8,
+    "assigning_cna": "github",
+    "published_date": "2026-12-07"
   },
   {
     "cve_id": "CVE-2026-9793",
