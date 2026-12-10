@@ -1434,7 +1434,7 @@ CVE-2025-68938,1.0,5.3,3.1,4.3,3.1,mitre,Analyzed,2025-12-26
 CVE-2025-69264,1.0,9.8,3.1,8.8,3.1,github,Modified,2026-01-07
 CVE-2026-0528,1.0,7.5,3.1,6.5,3.1,elastic,Analyzed,2026-01-13
 CVE-2026-102677,1.0,8.8,3.1,7.8,3.1,github,Analyzed,2026-09-29
-CVE-2026-109475,1.0,7.5,3.1,6.5,3.1,microsoft,Awaiting Analysis,2026-11-10
+CVE-2026-109475,1.0,7.5,3.1,6.5,3.1,microsoft,Analyzed,2026-11-10
 CVE-2026-109478,1.0,7.5,3.1,6.5,3.1,microsoft,Awaiting Analysis,2026-11-10
 CVE-2026-109481,1.0,7.5,3.1,6.5,3.1,microsoft,Awaiting Analysis,2026-11-10
 CVE-2026-114154,1.0,7.5,3.1,6.5,3.1,microsoft,Analyzed,2026-11-10
