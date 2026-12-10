@@ -1,9 +1,9 @@
 {
-  "total_cves": 319075,
-  "comparable_count": 14561,
-  "conflict_count": 2180,
+  "total_cves": 319879,
+  "comparable_count": 14563,
+  "conflict_count": 2181,
   "conflict_rate": 15.0,
-  "gap_count": 307507,
+  "gap_count": 308303,
   "rejected_scored_count": 0,
   "max_drift_score": 6.9,
   "max_drift_cve": "CVE-2025-47735",
@@ -12,7 +12,7 @@
   "avg_variance": 1.53,
   "median_variance": 1.3,
   "direction_asymmetry": {
-    "nvd_higher_count": 1340,
+    "nvd_higher_count": 1341,
     "gh_higher_count": 840
   },
   "conflict_by_year": {
@@ -30,7 +30,7 @@
     "2022": 12,
     "2023": 36,
     "2024": 578,
-    "2025": 513,
+    "2025": 514,
     "2026": 984
   },
   "conflict_direction_by_year": {
@@ -92,7 +92,7 @@
     "2023": {
       "nvd_higher": 21,
       "gh_higher": 15,
-      "comparable": 123
+      "comparable": 124
     },
     "2024": {
       "nvd_higher": 307,
@@ -100,14 +100,14 @@
       "comparable": 1897
     },
     "2025": {
-      "nvd_higher": 328,
+      "nvd_higher": 329,
       "gh_higher": 185,
       "comparable": 2275
     },
     "2026": {
       "nvd_higher": 653,
       "gh_higher": 331,
-      "comparable": 8326
+      "comparable": 8327
     }
   },
   "severity_flip_count": 1223,
@@ -122,7 +122,7 @@
     "High\u2192Low": 24,
     "Medium\u2192Critical": 37,
     "Medium\u2192High": 252,
-    "Medium\u2192Medium": 571,
+    "Medium\u2192Medium": 572,
     "Medium\u2192Low": 156,
     "Low\u2192Critical": 1,
     "Low\u2192High": 2,
@@ -133,13 +133,13 @@
     "nvd": {
       "Critical": 335,
       "High": 776,
-      "Medium": 1016,
+      "Medium": 1017,
       "Low": 53
     },
     "gh": {
       "Critical": 222,
       "High": 687,
-      "Medium": 1054,
+      "Medium": 1055,
       "Low": 217
     }
   },
@@ -152,7 +152,7 @@
     {
       "bucket": "0.5-1.0",
       "min": 0.5,
-      "count": 391
+      "count": 392
     },
     {
       "bucket": "1.0-1.5",
@@ -218,10 +218,10 @@
   "severity_distribution": {
     "Critical": 335,
     "High": 776,
-    "Medium": 1016,
+    "Medium": 1017,
     "Low": 53
   },
-  "avg_days_to_analysis": 2723.8,
-  "p90_days_to_analysis": 7144,
-  "generated_at": "2026-12-10T02:13:50Z"
+  "avg_days_to_analysis": 2720.3,
+  "p90_days_to_analysis": 7142,
+  "generated_at": "2026-12-10T21:55:08Z"
 }

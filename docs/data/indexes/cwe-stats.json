@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:13:51Z",
+  "generated_at": "2026-12-10T21:55:08Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -52,9 +52,9 @@
     {
       "cwe_id": "CWE-770",
       "name": "Allocation of Resources Without Limits",
-      "conflict_count": 65,
-      "avg_variance": 1.76,
-      "nvd_higher_count": 55,
+      "conflict_count": 66,
+      "avg_variance": 1.74,
+      "nvd_higher_count": 56,
       "gh_higher_count": 10
     },
     {
