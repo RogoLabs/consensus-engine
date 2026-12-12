@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:12:20Z",
+  "generated_at": "2026-12-12T09:10:45Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -108,9 +108,9 @@
     {
       "cwe_id": "CWE-862",
       "name": "Missing Authorization",
-      "conflict_count": 41,
+      "conflict_count": 42,
       "avg_variance": 1.25,
-      "nvd_higher_count": 26,
+      "nvd_higher_count": 27,
       "gh_higher_count": 15
     },
     {
@@ -132,9 +132,9 @@
     {
       "cwe_id": "CWE-352",
       "name": "Cross-Site Request Forgery",
-      "conflict_count": 32,
-      "avg_variance": 1.63,
-      "nvd_higher_count": 22,
+      "conflict_count": 33,
+      "avg_variance": 1.62,
+      "nvd_higher_count": 23,
       "gh_higher_count": 10
     },
     {
@@ -258,6 +258,14 @@
       "gh_higher_count": 8
     },
     {
+      "cwe_id": "CWE-346",
+      "name": "CWE-346",
+      "conflict_count": 19,
+      "avg_variance": 1.28,
+      "nvd_higher_count": 14,
+      "gh_higher_count": 5
+    },
+    {
       "cwe_id": "CWE-345",
       "name": "CWE-345",
       "conflict_count": 19,
@@ -272,14 +280,6 @@
       "avg_variance": 1.79,
       "nvd_higher_count": 8,
       "gh_higher_count": 10
-    },
-    {
-      "cwe_id": "CWE-346",
-      "name": "CWE-346",
-      "conflict_count": 18,
-      "avg_variance": 1.26,
-      "nvd_higher_count": 13,
-      "gh_higher_count": 5
     },
     {
       "cwe_id": "CWE-80",
