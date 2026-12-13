@@ -2,18 +2,18 @@
   "total_with_analysis_date": 200998,
   "avg_days_to_analysis": 2718.2,
   "p90_days_to_analysis": 7141,
-  "awaiting_analysis_count": 15801,
+  "awaiting_analysis_count": 15806,
   "undergoing_analysis_count": 690,
-  "deferred_count": 70650,
+  "deferred_count": 70735,
   "status_breakdown": {
     "Modified": 122189,
     "Rejected": 9395,
     "Analyzed": 78647,
-    "Deferred": 70650,
+    "Deferred": 70735,
     "Unknown": 14000,
-    "Awaiting Analysis": 15801,
+    "Awaiting Analysis": 15806,
     "Undergoing Analysis": 690,
-    "Received": 9241
+    "Received": 9258
   },
   "distribution_buckets": [
     {
@@ -41,5 +41,5 @@
       "count": 113477
     }
   ],
-  "generated_at": "2026-12-13T03:48:29Z"
+  "generated_at": "2026-12-13T20:52:03Z"
 }
