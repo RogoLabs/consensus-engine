@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:59:05Z",
+  "generated_at": "2026-12-15T09:27:11Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -108,9 +108,9 @@
     {
       "cwe_id": "CWE-862",
       "name": "Missing Authorization",
-      "conflict_count": 42,
-      "avg_variance": 1.25,
-      "nvd_higher_count": 27,
+      "conflict_count": 43,
+      "avg_variance": 1.27,
+      "nvd_higher_count": 28,
       "gh_higher_count": 15
     },
     {
@@ -274,6 +274,14 @@
       "gh_higher_count": 3
     },
     {
+      "cwe_id": "CWE-532",
+      "name": "Log Injection / Information Exposure Through Log",
+      "conflict_count": 18,
+      "avg_variance": 1.92,
+      "nvd_higher_count": 11,
+      "gh_higher_count": 7
+    },
+    {
       "cwe_id": "CWE-367",
       "name": "CWE-367",
       "conflict_count": 18,
@@ -296,14 +304,6 @@
       "avg_variance": 1.91,
       "nvd_higher_count": 12,
       "gh_higher_count": 5
-    },
-    {
-      "cwe_id": "CWE-532",
-      "name": "Log Injection / Information Exposure Through Log",
-      "conflict_count": 17,
-      "avg_variance": 1.99,
-      "nvd_higher_count": 11,
-      "gh_higher_count": 6
     },
     {
       "cwe_id": "CWE-88",
