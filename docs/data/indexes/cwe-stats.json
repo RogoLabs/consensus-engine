@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:43:24Z",
+  "generated_at": "2026-12-16T23:51:51Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -140,10 +140,10 @@
     {
       "cwe_id": "CWE-434",
       "name": "Unrestricted File Upload",
-      "conflict_count": 30,
-      "avg_variance": 1.78,
+      "conflict_count": 31,
+      "avg_variance": 1.73,
       "nvd_higher_count": 18,
-      "gh_higher_count": 12
+      "gh_higher_count": 13
     },
     {
       "cwe_id": "CWE-269",

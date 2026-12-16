@@ -1,14 +1,14 @@
 {
-  "total": 13582,
+  "total": 13581,
   "avg_github_score": 6.93,
   "severity_distribution": {
     "critical": 2094,
     "high": 4896,
-    "medium": 6038,
+    "medium": 6037,
     "low": 554
   },
   "nvd_status_breakdown": {
-    "No NVD Record": 13519,
+    "No NVD Record": 13518,
     "Rejected": 60,
     "Deferred": 1,
     "Analyzed": 2
@@ -4515,5 +4515,5 @@
       "published_date": null
     }
   ],
-  "generated_at": "2026-12-16T16:43:24Z"
+  "generated_at": "2026-12-16T23:51:51Z"
 }
