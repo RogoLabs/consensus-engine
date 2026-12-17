@@ -7770,7 +7770,7 @@
     "assigning_cna": "github",
     "nvd_score": 7.5,
     "nvd_cvss_version": "3.1",
-    "nvd_status": "Undergoing Analysis",
+    "nvd_status": "Analyzed",
     "github_score": 5.3,
     "github_cvss_version": "3.1",
     "published_date": "2024-06-06"

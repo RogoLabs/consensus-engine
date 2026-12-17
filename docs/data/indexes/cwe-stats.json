@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:22:27Z",
+  "generated_at": "2026-12-17T21:51:23Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -434,6 +434,14 @@
       "gh_higher_count": 3
     },
     {
+      "cwe_id": "CWE-754",
+      "name": "Improper Check for Unusual Conditions",
+      "conflict_count": 11,
+      "avg_variance": 1.65,
+      "nvd_higher_count": 10,
+      "gh_higher_count": 1
+    },
+    {
       "cwe_id": "CWE-732",
       "name": "Incorrect Permission Assignment",
       "conflict_count": 10,
@@ -472,14 +480,6 @@
       "avg_variance": 1.51,
       "nvd_higher_count": 5,
       "gh_higher_count": 5
-    },
-    {
-      "cwe_id": "CWE-754",
-      "name": "Improper Check for Unusual Conditions",
-      "conflict_count": 10,
-      "avg_variance": 1.64,
-      "nvd_higher_count": 9,
-      "gh_higher_count": 1
     },
     {
       "cwe_id": "CWE-266",

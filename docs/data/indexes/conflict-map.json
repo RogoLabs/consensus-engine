@@ -10744,6 +10744,14 @@
     "published_date": "2026-07-09"
   },
   {
+    "cve_id": "CVE-2026-136716",
+    "nvd_score": 9.8,
+    "github_score": 8.1,
+    "cvss_variance": 1.7,
+    "assigning_cna": "drupal",
+    "published_date": "2026-11-26"
+  },
+  {
     "cve_id": "CVE-2026-13697",
     "nvd_score": 9.1,
     "github_score": 7.4,

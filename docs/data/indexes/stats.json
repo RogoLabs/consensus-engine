@@ -1,9 +1,9 @@
 {
-  "total_cves": 323743,
-  "comparable_count": 14628,
-  "conflict_count": 2188,
+  "total_cves": 324516,
+  "comparable_count": 14638,
+  "conflict_count": 2189,
   "conflict_rate": 15.0,
-  "gap_count": 312127,
+  "gap_count": 312898,
   "rejected_scored_count": 0,
   "max_drift_score": 6.9,
   "max_drift_cve": "CVE-2025-47735",
@@ -12,7 +12,7 @@
   "avg_variance": 1.53,
   "median_variance": 1.3,
   "direction_asymmetry": {
-    "nvd_higher_count": 1346,
+    "nvd_higher_count": 1347,
     "gh_higher_count": 842
   },
   "conflict_by_year": {
@@ -31,7 +31,7 @@
     "2023": 36,
     "2024": 578,
     "2025": 514,
-    "2026": 991
+    "2026": 992
   },
   "conflict_direction_by_year": {
     "2012": {
@@ -105,15 +105,15 @@
       "comparable": 2275
     },
     "2026": {
-      "nvd_higher": 658,
+      "nvd_higher": 659,
       "gh_higher": 333,
-      "comparable": 8390
+      "comparable": 8400
     }
   },
-  "severity_flip_count": 1229,
+  "severity_flip_count": 1230,
   "severity_flip_matrix": {
     "Critical\u2192Critical": 91,
-    "Critical\u2192High": 167,
+    "Critical\u2192High": 168,
     "Critical\u2192Medium": 71,
     "Critical\u2192Low": 8,
     "High\u2192Critical": 94,
@@ -131,14 +131,14 @@
   },
   "severity_matrix_totals": {
     "nvd": {
-      "Critical": 337,
+      "Critical": 338,
       "High": 779,
       "Medium": 1019,
       "Low": 53
     },
     "gh": {
       "Critical": 223,
-      "High": 689,
+      "High": 690,
       "Medium": 1058,
       "Low": 218
     }
@@ -162,7 +162,7 @@
     {
       "bucket": "1.5-2.0",
       "min": 1.5,
-      "count": 364
+      "count": 365
     },
     {
       "bucket": "2.0-2.5",
@@ -216,12 +216,12 @@
     }
   ],
   "severity_distribution": {
-    "Critical": 337,
+    "Critical": 338,
     "High": 779,
     "Medium": 1019,
     "Low": 53
   },
-  "avg_days_to_analysis": 2709.0,
-  "p90_days_to_analysis": 7139,
-  "generated_at": "2026-12-17T12:22:26Z"
+  "avg_days_to_analysis": 2705.6,
+  "p90_days_to_analysis": 7134,
+  "generated_at": "2026-12-17T21:51:22Z"
 }

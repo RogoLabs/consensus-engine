@@ -1,20 +1,20 @@
 {
-  "comparable_conflicts": 2188,
+  "comparable_conflicts": 2189,
   "vector_only_conflicts": 79,
-  "generated_at": "2026-12-17T12:22:26Z",
+  "generated_at": "2026-12-17T21:51:21Z",
   "metrics": [
     {
       "key": "AC",
       "name": "Attack Complexity",
-      "total": 2188,
-      "disagree_count": 704,
+      "total": 2189,
+      "disagree_count": 705,
       "disagree_rate": 32.2,
-      "nvd_higher_count": 649,
+      "nvd_higher_count": 650,
       "gh_higher_count": 55,
       "top_transitions": [
         {
           "transition": "L\u2192H",
-          "count": 649
+          "count": 650
         },
         {
           "transition": "H\u2192L",
@@ -25,7 +25,7 @@
     {
       "key": "A",
       "name": "Availability",
-      "total": 2188,
+      "total": 2189,
       "disagree_count": 670,
       "disagree_rate": 30.6,
       "nvd_higher_count": 412,
@@ -56,9 +56,9 @@
     {
       "key": "C",
       "name": "Confidentiality",
-      "total": 2188,
+      "total": 2189,
       "disagree_count": 627,
-      "disagree_rate": 28.7,
+      "disagree_rate": 28.6,
       "nvd_higher_count": 318,
       "gh_higher_count": 309,
       "top_transitions": [
@@ -87,7 +87,7 @@
     {
       "key": "S",
       "name": "Scope",
-      "total": 2188,
+      "total": 2189,
       "disagree_count": 578,
       "disagree_rate": 26.4,
       "nvd_higher_count": 229,
@@ -106,7 +106,7 @@
     {
       "key": "I",
       "name": "Integrity",
-      "total": 2188,
+      "total": 2189,
       "disagree_count": 571,
       "disagree_rate": 26.1,
       "nvd_higher_count": 308,
@@ -137,7 +137,7 @@
     {
       "key": "PR",
       "name": "Privileges Required",
-      "total": 2188,
+      "total": 2189,
       "disagree_count": 513,
       "disagree_rate": 23.4,
       "nvd_higher_count": 344,
@@ -168,7 +168,7 @@
     {
       "key": "UI",
       "name": "User Interaction",
-      "total": 2188,
+      "total": 2189,
       "disagree_count": 310,
       "disagree_rate": 14.2,
       "nvd_higher_count": 174,
@@ -187,7 +187,7 @@
     {
       "key": "AV",
       "name": "Attack Vector",
-      "total": 2188,
+      "total": 2189,
       "disagree_count": 153,
       "disagree_rate": 7.0,
       "nvd_higher_count": 122,
