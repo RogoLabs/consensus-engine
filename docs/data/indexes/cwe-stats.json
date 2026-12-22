@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:27:27Z",
+  "generated_at": "2026-12-22T22:51:10Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -354,6 +354,14 @@
       "gh_higher_count": 4
     },
     {
+      "cwe_id": "CWE-201",
+      "name": "CWE-201",
+      "conflict_count": 15,
+      "avg_variance": 1.26,
+      "nvd_higher_count": 11,
+      "gh_higher_count": 4
+    },
+    {
       "cwe_id": "CWE-611",
       "name": "XXE",
       "conflict_count": 14,
@@ -368,14 +376,6 @@
       "avg_variance": 2.26,
       "nvd_higher_count": 12,
       "gh_higher_count": 2
-    },
-    {
-      "cwe_id": "CWE-201",
-      "name": "CWE-201",
-      "conflict_count": 14,
-      "avg_variance": 1.33,
-      "nvd_higher_count": 10,
-      "gh_higher_count": 4
     },
     {
       "cwe_id": "CWE-116",

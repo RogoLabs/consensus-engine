@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T13:27:27Z",
+  "generated_at": "2026-12-22T22:51:09Z",
   "cnas": [
     {
       "name": "nvidia",
-      "total": 992,
+      "total": 1009,
       "comparable": 9,
       "conflicts": 6,
       "conflict_rate": 66.7,
@@ -11,6 +11,17 @@
       "nvd_higher_count": 3,
       "gh_higher_count": 3,
       "top_cve": "CVE-2026-24157"
+    },
+    {
+      "name": "vaadin",
+      "total": 21,
+      "comparable": 5,
+      "conflicts": 3,
+      "conflict_rate": 60.0,
+      "avg_drift": 1.13,
+      "nvd_higher_count": 3,
+      "gh_higher_count": 0,
+      "top_cve": "CVE-2022-29567"
     },
     {
       "name": "ERIC",
@@ -35,19 +46,19 @@
       "top_cve": "CVE-2024-9148"
     },
     {
-      "name": "vaadin",
-      "total": 21,
-      "comparable": 5,
+      "name": "rapid7",
+      "total": 239,
+      "comparable": 6,
       "conflicts": 3,
-      "conflict_rate": 60.0,
-      "avg_drift": 1.13,
+      "conflict_rate": 50.0,
+      "avg_drift": 1.53,
       "nvd_higher_count": 3,
       "gh_higher_count": 0,
-      "top_cve": "CVE-2022-29567"
+      "top_cve": "CVE-2026-7573"
     },
     {
       "name": "mongodb",
-      "total": 431,
+      "total": 433,
       "comparable": 16,
       "conflicts": 8,
       "conflict_rate": 50.0,
@@ -66,17 +77,6 @@
       "nvd_higher_count": 4,
       "gh_higher_count": 1,
       "top_cve": "CVE-2025-10713"
-    },
-    {
-      "name": "rapid7",
-      "total": 236,
-      "comparable": 6,
-      "conflicts": 3,
-      "conflict_rate": 50.0,
-      "avg_drift": 1.53,
-      "nvd_higher_count": 3,
-      "gh_higher_count": 0,
-      "top_cve": "CVE-2026-7573"
     },
     {
       "name": "PostgreSQL",
@@ -135,7 +135,7 @@
     },
     {
       "name": "grafana",
-      "total": 140,
+      "total": 148,
       "comparable": 33,
       "conflicts": 13,
       "conflict_rate": 39.4,
@@ -212,7 +212,7 @@
     },
     {
       "name": "openjs",
-      "total": 252,
+      "total": 253,
       "comparable": 113,
       "conflicts": 26,
       "conflict_rate": 23.0,
@@ -278,10 +278,10 @@
     },
     {
       "name": "github",
-      "total": 19047,
-      "comparable": 7461,
+      "total": 19067,
+      "comparable": 7479,
       "conflicts": 1325,
-      "conflict_rate": 17.8,
+      "conflict_rate": 17.7,
       "avg_drift": 1.47,
       "nvd_higher_count": 795,
       "gh_higher_count": 530,
@@ -289,12 +289,12 @@
     },
     {
       "name": "microsoft",
-      "total": 13301,
+      "total": 13311,
       "comparable": 276,
-      "conflicts": 45,
-      "conflict_rate": 16.3,
-      "avg_drift": 1.25,
-      "nvd_higher_count": 29,
+      "conflicts": 47,
+      "conflict_rate": 17.0,
+      "avg_drift": 1.22,
+      "nvd_higher_count": 31,
       "gh_higher_count": 16,
       "top_cve": "CVE-2020-1037"
     },
@@ -354,17 +354,6 @@
       "top_cve": "CVE-2024-34391"
     },
     {
-      "name": "openssl",
-      "total": 156,
-      "comparable": 19,
-      "conflicts": 2,
-      "conflict_rate": 10.5,
-      "avg_drift": 2.25,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 2,
-      "top_cve": "CVE-2022-3602"
-    },
-    {
       "name": "google",
       "total": 7351,
       "comparable": 19,
@@ -376,8 +365,19 @@
       "top_cve": "CVE-2024-4128"
     },
     {
+      "name": "openssl",
+      "total": 157,
+      "comparable": 19,
+      "conflicts": 2,
+      "conflict_rate": 10.5,
+      "avg_drift": 2.25,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 2,
+      "top_cve": "CVE-2022-3602"
+    },
+    {
       "name": "cert",
-      "total": 3594,
+      "total": 3600,
       "comparable": 50,
       "conflicts": 5,
       "conflict_rate": 10.0,
@@ -410,7 +410,7 @@
     },
     {
       "name": "apache",
-      "total": 2643,
+      "total": 2670,
       "comparable": 759,
       "conflicts": 58,
       "conflict_rate": 7.6,
@@ -418,6 +418,17 @@
       "nvd_higher_count": 33,
       "gh_higher_count": 25,
       "top_cve": "CVE-2024-42447"
+    },
+    {
+      "name": "redhat",
+      "total": 10022,
+      "comparable": 735,
+      "conflicts": 52,
+      "conflict_rate": 7.1,
+      "avg_drift": 1.22,
+      "nvd_higher_count": 30,
+      "gh_higher_count": 22,
+      "top_cve": "CVE-2026-53474"
     },
     {
       "name": "suse",
@@ -429,17 +440,6 @@
       "nvd_higher_count": 1,
       "gh_higher_count": 3,
       "top_cve": "CVE-2025-67601"
-    },
-    {
-      "name": "redhat",
-      "total": 10002,
-      "comparable": 735,
-      "conflicts": 52,
-      "conflict_rate": 7.1,
-      "avg_drift": 1.22,
-      "nvd_higher_count": 30,
-      "gh_higher_count": 22,
-      "top_cve": "CVE-2026-53474"
     },
     {
       "name": "fb",
@@ -454,7 +454,7 @@
     },
     {
       "name": "adobe",
-      "total": 5284,
+      "total": 5337,
       "comparable": 98,
       "conflicts": 6,
       "conflict_rate": 6.1,
@@ -509,7 +509,7 @@
     },
     {
       "name": "or",
-      "total": 2002,
+      "total": 2003,
       "comparable": 28,
       "conflicts": 1,
       "conflict_rate": 3.6,
@@ -542,8 +542,8 @@
     },
     {
       "name": "vulncheck",
-      "total": 16821,
-      "comparable": 751,
+      "total": 16952,
+      "comparable": 769,
       "conflicts": 5,
       "conflict_rate": 0.7,
       "avg_drift": 1.56,
@@ -553,8 +553,8 @@
     },
     {
       "name": "vuldb",
-      "total": 15261,
-      "comparable": 338,
+      "total": 15321,
+      "comparable": 339,
       "conflicts": 1,
       "conflict_rate": 0.3,
       "avg_drift": 2.8,
@@ -563,41 +563,8 @@
       "top_cve": "CVE-2024-4596"
     },
     {
-      "name": "vulncheck.com",
-      "total": 426,
-      "comparable": 5,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "VulDB",
-      "total": 139,
-      "comparable": 13,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "harborist",
-      "total": 41,
-      "comparable": 13,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
       "name": "AMZN",
-      "total": 330,
+      "total": 331,
       "comparable": 49,
       "conflicts": 0,
       "conflict_rate": 0.0,
@@ -607,118 +574,8 @@
       "top_cve": null
     },
     {
-      "name": "vuldb.com",
-      "total": 531,
-      "comparable": 7,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "blacklanternsecurity",
-      "total": 22,
-      "comparable": 10,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "sap",
-      "total": 616,
-      "comparable": 6,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "Checkmarx",
-      "total": 36,
-      "comparable": 10,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "EEF",
-      "total": 548,
-      "comparable": 9,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "TYPO3",
-      "total": 168,
-      "comparable": 5,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "pivotal",
-      "total": 6,
-      "comparable": 6,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
       "name": "cisa-cg",
-      "total": 302,
-      "comparable": 5,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "TuranSec",
-      "total": 212,
-      "comparable": 8,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "oracle",
-      "total": 9703,
-      "comparable": 5,
-      "conflicts": 0,
-      "conflict_rate": 0.0,
-      "avg_drift": 0,
-      "nvd_higher_count": 0,
-      "gh_higher_count": 0,
-      "top_cve": null
-    },
-    {
-      "name": "bcorg",
-      "total": 85,
+      "total": 304,
       "comparable": 5,
       "conflicts": 0,
       "conflict_rate": 0.0,
@@ -750,6 +607,61 @@
       "top_cve": null
     },
     {
+      "name": "sap",
+      "total": 616,
+      "comparable": 6,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "EEF",
+      "total": 557,
+      "comparable": 9,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "bcorg",
+      "total": 85,
+      "comparable": 5,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "TYPO3",
+      "total": 168,
+      "comparable": 5,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "Checkmarx",
+      "total": 36,
+      "comparable": 10,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
       "name": "trendmicro",
       "total": 2323,
       "comparable": 15,
@@ -761,9 +673,108 @@
       "top_cve": null
     },
     {
+      "name": "harborist",
+      "total": 41,
+      "comparable": 13,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "blacklanternsecurity",
+      "total": 22,
+      "comparable": 10,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "vuldb.com",
+      "total": 532,
+      "comparable": 7,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "SNOWFLAKE",
+      "total": 24,
+      "comparable": 5,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "VulDB",
+      "total": 139,
+      "comparable": 13,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "TuranSec",
+      "total": 212,
+      "comparable": 8,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "vulncheck.com",
+      "total": 426,
+      "comparable": 5,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "oracle",
+      "total": 9703,
+      "comparable": 5,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
       "name": "emc",
-      "total": 1894,
+      "total": 1925,
       "comparable": 35,
+      "conflicts": 0,
+      "conflict_rate": 0.0,
+      "avg_drift": 0,
+      "nvd_higher_count": 0,
+      "gh_higher_count": 0,
+      "top_cve": null
+    },
+    {
+      "name": "pivotal",
+      "total": 6,
+      "comparable": 6,
       "conflicts": 0,
       "conflict_rate": 0.0,
       "avg_drift": 0,
