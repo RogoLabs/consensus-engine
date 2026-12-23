@@ -1,9 +1,9 @@
 {
-  "total_cves": 328014,
-  "comparable_count": 14759,
-  "conflict_count": 2191,
+  "total_cves": 328429,
+  "comparable_count": 14797,
+  "conflict_count": 2192,
   "conflict_rate": 14.8,
-  "gap_count": 316370,
+  "gap_count": 316780,
   "rejected_scored_count": 0,
   "max_drift_score": 6.9,
   "max_drift_cve": "CVE-2025-47735",
@@ -12,7 +12,7 @@
   "avg_variance": 1.53,
   "median_variance": 1.3,
   "direction_asymmetry": {
-    "nvd_higher_count": 1349,
+    "nvd_higher_count": 1350,
     "gh_higher_count": 842
   },
   "conflict_by_year": {
@@ -31,7 +31,7 @@
     "2023": 36,
     "2024": 578,
     "2025": 514,
-    "2026": 994
+    "2026": 995
   },
   "conflict_direction_by_year": {
     "2012": {
@@ -92,7 +92,7 @@
     "2023": {
       "nvd_higher": 21,
       "gh_higher": 15,
-      "comparable": 129
+      "comparable": 131
     },
     "2024": {
       "nvd_higher": 307,
@@ -105,12 +105,12 @@
       "comparable": 2276
     },
     "2026": {
-      "nvd_higher": 661,
+      "nvd_higher": 662,
       "gh_higher": 333,
-      "comparable": 8515
+      "comparable": 8551
     }
   },
-  "severity_flip_count": 1230,
+  "severity_flip_count": 1231,
   "severity_flip_matrix": {
     "Critical\u2192Critical": 91,
     "Critical\u2192High": 168,
@@ -118,7 +118,7 @@
     "Critical\u2192Low": 8,
     "High\u2192Critical": 94,
     "High\u2192High": 269,
-    "High\u2192Medium": 394,
+    "High\u2192Medium": 395,
     "High\u2192Low": 24,
     "Medium\u2192Critical": 37,
     "Medium\u2192High": 253,
@@ -132,14 +132,14 @@
   "severity_matrix_totals": {
     "nvd": {
       "Critical": 338,
-      "High": 781,
+      "High": 782,
       "Medium": 1019,
       "Low": 53
     },
     "gh": {
       "Critical": 223,
       "High": 692,
-      "Medium": 1058,
+      "Medium": 1059,
       "Low": 218
     }
   },
@@ -162,7 +162,7 @@
     {
       "bucket": "1.5-2.0",
       "min": 1.5,
-      "count": 365
+      "count": 366
     },
     {
       "bucket": "2.0-2.5",
@@ -217,11 +217,11 @@
   ],
   "severity_distribution": {
     "Critical": 338,
-    "High": 781,
+    "High": 782,
     "Medium": 1019,
     "Low": 53
   },
-  "avg_days_to_analysis": 2697.0,
-  "p90_days_to_analysis": 7134,
-  "generated_at": "2026-12-23T13:08:48Z"
+  "avg_days_to_analysis": 2695.0,
+  "p90_days_to_analysis": 7133,
+  "generated_at": "2026-12-23T22:38:32Z"
 }

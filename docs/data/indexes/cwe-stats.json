@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:08:49Z",
+  "generated_at": "2026-12-23T22:38:33Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -282,6 +282,14 @@
       "gh_higher_count": 3
     },
     {
+      "cwe_id": "CWE-835",
+      "name": "CWE-835",
+      "conflict_count": 18,
+      "avg_variance": 1.89,
+      "nvd_higher_count": 13,
+      "gh_higher_count": 5
+    },
+    {
       "cwe_id": "CWE-532",
       "name": "Log Injection / Information Exposure Through Log",
       "conflict_count": 18,
@@ -296,14 +304,6 @@
       "avg_variance": 1.56,
       "nvd_higher_count": 3,
       "gh_higher_count": 14
-    },
-    {
-      "cwe_id": "CWE-835",
-      "name": "CWE-835",
-      "conflict_count": 17,
-      "avg_variance": 1.91,
-      "nvd_higher_count": 12,
-      "gh_higher_count": 5
     },
     {
       "cwe_id": "CWE-88",
