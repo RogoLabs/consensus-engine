@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:30:41Z",
+  "generated_at": "2026-12-29T23:08:30Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -68,9 +68,9 @@
     {
       "cwe_id": "CWE-20",
       "name": "Improper Input Validation",
-      "conflict_count": 56,
-      "avg_variance": 1.54,
-      "nvd_higher_count": 37,
+      "conflict_count": 57,
+      "avg_variance": 1.55,
+      "nvd_higher_count": 38,
       "gh_higher_count": 19
     },
     {
