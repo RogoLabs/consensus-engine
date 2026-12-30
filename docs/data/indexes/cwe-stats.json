@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:41:10Z",
+  "generated_at": "2026-12-30T23:20:01Z",
   "cwes": [
     {
       "cwe_id": "CWE-79",
@@ -196,10 +196,10 @@
     {
       "cwe_id": "CWE-306",
       "name": "Missing Authentication",
-      "conflict_count": 22,
-      "avg_variance": 1.04,
+      "conflict_count": 23,
+      "avg_variance": 1.07,
       "nvd_higher_count": 13,
-      "gh_higher_count": 9
+      "gh_higher_count": 10
     },
     {
       "cwe_id": "CWE-285",

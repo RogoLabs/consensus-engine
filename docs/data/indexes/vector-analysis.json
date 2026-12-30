@@ -1,12 +1,12 @@
 {
-  "comparable_conflicts": 2194,
+  "comparable_conflicts": 2195,
   "vector_only_conflicts": 78,
-  "generated_at": "2026-12-30T13:41:08Z",
+  "generated_at": "2026-12-30T23:20:00Z",
   "metrics": [
     {
       "key": "AC",
       "name": "Attack Complexity",
-      "total": 2194,
+      "total": 2195,
       "disagree_count": 708,
       "disagree_rate": 32.3,
       "nvd_higher_count": 653,
@@ -25,7 +25,7 @@
     {
       "key": "A",
       "name": "Availability",
-      "total": 2194,
+      "total": 2195,
       "disagree_count": 671,
       "disagree_rate": 30.6,
       "nvd_higher_count": 412,
@@ -56,7 +56,7 @@
     {
       "key": "C",
       "name": "Confidentiality",
-      "total": 2194,
+      "total": 2195,
       "disagree_count": 629,
       "disagree_rate": 28.7,
       "nvd_higher_count": 319,
@@ -87,7 +87,7 @@
     {
       "key": "S",
       "name": "Scope",
-      "total": 2194,
+      "total": 2195,
       "disagree_count": 579,
       "disagree_rate": 26.4,
       "nvd_higher_count": 229,
@@ -106,11 +106,11 @@
     {
       "key": "I",
       "name": "Integrity",
-      "total": 2194,
-      "disagree_count": 573,
-      "disagree_rate": 26.1,
+      "total": 2195,
+      "disagree_count": 574,
+      "disagree_rate": 26.2,
       "nvd_higher_count": 309,
-      "gh_higher_count": 264,
+      "gh_higher_count": 265,
       "top_transitions": [
         {
           "transition": "H\u2192L",
@@ -137,7 +137,7 @@
     {
       "key": "PR",
       "name": "Privileges Required",
-      "total": 2194,
+      "total": 2195,
       "disagree_count": 513,
       "disagree_rate": 23.4,
       "nvd_higher_count": 344,
@@ -168,7 +168,7 @@
     {
       "key": "UI",
       "name": "User Interaction",
-      "total": 2194,
+      "total": 2195,
       "disagree_count": 312,
       "disagree_rate": 14.2,
       "nvd_higher_count": 176,
@@ -187,7 +187,7 @@
     {
       "key": "AV",
       "name": "Attack Vector",
-      "total": 2194,
+      "total": 2195,
       "disagree_count": 153,
       "disagree_rate": 7.0,
       "nvd_higher_count": 122,
